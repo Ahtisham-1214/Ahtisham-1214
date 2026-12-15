@@ -76,7 +76,7 @@
     <img src="assets/512x512.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/Ubuntu.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/linux.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/blockchain.svg" height="40"/>&nbsp;&nbsp;
+    <img src="assets/blockchain.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/bitcoin.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/ethereum.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/metamask.svg" height="40"/>&nbsp;&nbsp;
