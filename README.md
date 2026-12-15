@@ -20,6 +20,9 @@
     <a href="https://mail.google.com/mail/?view=cm&to=ahtishamshaikh1214@gmail.com">
         <img src="assets/mygmail.png" height="40" alt="Gmail">
     </a>&nbsp;&nbsp;
+    <a href="https://api.whatsapp.com/send?phone=923448143397">
+        <img src="assets/whatsapp.png" height="40" alt="Whatsapp">
+    </a>&nbsp;&nbsp;
     <a href="https://x.com/Ahtisham1214">
         <img src="assets/mytwitter.png" height="38" alt="X">
 
