@@ -45,6 +45,7 @@
     <img src="assets/java.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/python.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/dart.png" height="40"/>&nbsp;&nbsp;
+    <img src="assets/solidity.svg" height="40"/>&nbsp;&nbsp;
     <br><br><br>
 <b>Libraries & Frameworks:</b>&nbsp;&nbsp;&nbsp;
     <img src="assets/react.png" height="40"/>&nbsp;&nbsp;
